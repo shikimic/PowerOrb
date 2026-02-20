@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "/home/cerium219/.gradle/daemon/8.3/com.example.powerorb.app-merged_res-40:/xml_backup_rules.xml.flat",
+        "source": "/home/cerium219/.gradle/daemon/8.3/com.example.powerorb.app-main-42:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.powerorb.app-merged_res-40:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.powerorb.app-main-42:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/cerium219/.gradle/daemon/8.3/com.example.powerorb.app-merged_res-40:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/cerium219/.gradle/daemon/8.3/com.example.powerorb.app-main-42:/xml/data_extraction_rules.xml"
+    }
+]
